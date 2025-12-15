@@ -1,1 +1,1 @@
-# smart-email-assistant
+# smart-email-ai-assistant
